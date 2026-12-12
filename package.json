@@ -1,0 +1,37 @@
+{
+  "name": "icloud-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server for iCloud Mail and Calendar. Password stays in the macOS Keychain.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "icloud",
+    "imap",
+    "caldav"
+  ],
+  "author": "Elmo Tanu Miharja",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "icloud-mcp": "src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ical.js": "^2.2.1",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "nodemailer": "^10.6.6",
+    "tsdav": "^2.5.2",
+    "zod": "^4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elmotan95/icloud-mcp.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
